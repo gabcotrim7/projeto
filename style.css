@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20231010/pngtree-innovative-design-vibrant-abstract-green-leaves-texture-as-a-nature-background-image_13626720.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  backdrop-filter: blur(5px);
+  font-family: "Arimo", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lado-esquerdo {
+  max-width: 50%;
+  color: blanchedalmond;
+  text-align: center;
+  padding: 20px;
+}
+
+.cachorrinho img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+
+
+.textos .boas-vindas {
+  font-size: 20px;
+  font-weight: bold;
+  border: 1px solid blanchedalmond;
+  display: inline-block;
+  padding: 5px 10px;
+  margin-bottom: 10px;
+}
+
+.textos .textoMaior {
+  font-size: 80px;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 20px;
+}
+
+.textos .descricao {
+  font-size: 25px;
+  line-height: 1.5;
+}
+
+.login-box {
+  background-color: #b7cc97d4;
+  padding: 30px 40px;
+  border-radius: 25px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  max-width: 300px;
+  position: relative;
+  right: 150px;
+}
+
+.login-box h2 {
+  font-family: "Playfair Display", serif;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.login-box label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+  color: #fff;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 30px;
+  border: none;
+  margin-bottom: 10px;
+  box-shadow: 4px 4px 0px #222;
+}
+
+.login-box .links {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.login-box .links a {
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4b6e37;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-box button:hover {
+  background-color: #3b5c2d;
+}
+
+.continuar {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.continuar a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
